@@ -1007,3 +1007,987 @@
                         bgClass: 'from-purple-950 via-indigo-950 to-slate-950',
                         cardClass: 'bg-purple-950/75 border-purple-400/50',
                         accentBtn: 'bg-purple-400 hover:bg-purple-300 text-slate-950 shadow-[0_5px_0_#581c87]',
+                        decorationType: 'paldea_region',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><path d="M16 48 V28 A16 16 0 0 1 48 28 V48 L40 42 L32 48 L24 42 Z" fill="#c084fc" stroke="#f3e8ff" stroke-width="2.5"/></svg>`,
+                        proofScene: {
+                            badge: 'CABO LINK • EVOLUÇÃO',
+                            caption: 'HAUNTER foi trocado via Cabo Link e evoluiu para o temível GENGAR!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-b from-slate-950 via-purple-950 to-indigo-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <ellipse cx="200" cy="96" rx="52" ry="46" fill="#7e22ce" stroke="#1e1b4b" stroke-width="3"/>
+                                            <path d="M168 102 Q 200 128 232 102 Z" fill="#ffffff"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#3b0764" stroke="#e9d5ff" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#f3e8ff" font-family="monospace">GENGAR #0094</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'medio_3',
+                        question: 'Qual lendário de Hoenn é o grande rival terrestre de Kyogre?',
+                        expectedAnswer: 'groudon',
+                        caseSensitive: false,
+                        themeName: 'Conflito dos Continentes',
+                        hint: 'O colosso vermelho do tipo Terra que expandiu os continentes.',
+                        explanation: 'Groudon representa a terra e o magma, travando batalhas milenares contra Kyogre dos oceanos!',
+                        bgClass: 'from-red-900 via-orange-900 to-stone-950',
+                        cardClass: 'bg-red-950/75 border-orange-500/50',
+                        accentBtn: 'bg-orange-500 hover:bg-orange-400 text-white shadow-[0_5px_0_#7c2d12]',
+                        decorationType: 'water_ground',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><polygon points="10,50 26,18 38,36 48,22 56,50" fill="#ef4444" stroke="#fed7aa" stroke-width="2.5"/></svg>`,
+                        proofScene: {
+                            badge: 'HOENN • LENDÁRIO CONTINENTAL',
+                            caption: 'GROUDON ativou SECA! O sol intenso evaporou a tempestade oceânica de Hoenn!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-b from-amber-500 via-red-700 to-stone-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <path d="M135 125 L155 62 L215 54 L265 82 L255 128 Z" fill="#dc2626" stroke="#1c1917" stroke-width="3"/>
+                                        </g>
+                                        <rect x="125" y="148" width="150" height="20" rx="5" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#ffffff" font-family="monospace">GROUDON #0383</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'medio_4',
+                        question: 'Qual Pokémon Lutador e Aço de Sinnoh é famoso por ler auras?',
+                        expectedAnswer: 'lucario',
+                        caseSensitive: false,
+                        themeName: 'Templo da Aura de Sinnoh',
+                        hint: 'Evolução de Riolu, protagonizou o filme com Sir Aaron.',
+                        explanation: 'Lucario detecta e manipula ondas de Aura de qualquer ser vivo a quilômetros de distância!',
+                        bgClass: 'from-blue-900 via-cyan-900 to-slate-950',
+                        cardClass: 'bg-blue-950/75 border-cyan-400/50',
+                        accentBtn: 'bg-cyan-400 hover:bg-cyan-300 text-slate-950 shadow-[0_5px_0_#155e75]',
+                        decorationType: 'divine_pantheon',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><circle cx="32" cy="32" r="18" fill="none" stroke="#38bdf8" stroke-width="3"/></svg>`,
+                        proofScene: {
+                            badge: 'SINNOH • GUARDIÃO DA AURA',
+                            caption: 'LUCARIO concentrou sua energia espiritual e disparou ESFERA DE AURA!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-r from-slate-950 via-blue-950 to-cyan-900 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <circle cx="160" cy="68" r="18" fill="#2563eb" stroke="#0f172a" stroke-width="2.5"/>
+                                            <ellipse cx="160" cy="106" rx="16" ry="24" fill="#fef08a" stroke="#0f172a" stroke-width="2.5"/>
+                                        </g>
+                                        <circle cx="268" cy="90" r="22" fill="#7dd3fc" stroke="#ffffff" stroke-width="3"/>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#1e3a8a" stroke="#7dd3fc" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#e0f2fe" font-family="monospace">LUCARIO #0448</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'medio_5',
+                        question: 'Qual Pokémon gigante bloqueia estradas dormindo e acorda com a Poké Flauta?',
+                        expectedAnswer: 'snorlax',
+                        caseSensitive: false,
+                        themeName: 'Rota 12 • Caminho Bloqueado',
+                        hint: 'Pesa mais de 460 kg e adora comer e tirar longas sonecas.',
+                        explanation: 'Snorlax bloqueia pontes e rotas em Kanto até que o som da Poké Flauta o acorde!',
+                        bgClass: 'from-teal-800 via-emerald-900 to-slate-950',
+                        cardClass: 'bg-teal-950/75 border-emerald-400/50',
+                        accentBtn: 'bg-emerald-400 hover:bg-emerald-300 text-slate-950 shadow-[0_5px_0_#065f46]',
+                        decorationType: 'world_fame',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><text x="14" y="42" font-size="22" font-weight="900" fill="#a7f3d0">Zzz</text></svg>`,
+                        proofScene: {
+                            badge: 'ROTA 12 • POKÉ FLAUTA',
+                            caption: 'A música da POKÉ FLAUTA ecoou pela rota! SNORLAX acordou cheio de energia!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-b from-sky-300 via-emerald-300 to-green-600 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <ellipse cx="205" cy="112" rx="68" ry="44" fill="#1e3a5f" stroke="#0f172a" stroke-width="3"/>
+                                            <ellipse cx="205" cy="116" rx="48" ry="32" fill="#fef3c7"/>
+                                            <circle cx="205" cy="64" r="28" fill="#1e3a5f" stroke="#0f172a" stroke-width="3"/>
+                                        </g>
+                                        <rect x="130" y="150" width="140" height="20" rx="5" fill="#0f172a" stroke="#a7f3d0" stroke-width="1.5"/>
+                                        <text x="200" y="163" text-anchor="middle" font-size="9" font-weight="900" fill="#6ee7b7" font-family="monospace">SNORLAX #0143</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'medio_6',
+                        question: 'Qual Pokémon Dragão de Kanto evolui de Dragonair no nível 55?',
+                        expectedAnswer: 'dragonite',
+                        caseSensitive: false,
+                        themeName: 'Zona Safari & Caverna Celeste',
+                        hint: 'É o primeiro pseudolendário da franquia, com corpo laranja e asas pequenas.',
+                        explanation: 'Dragonite é o primeiro pseudolendário da história, capaz de dar a volta ao mundo em 16 horas!',
+                        bgClass: 'from-orange-800 via-amber-900 to-slate-950',
+                        cardClass: 'bg-orange-950/75 border-amber-400/50',
+                        accentBtn: 'bg-amber-400 hover:bg-amber-300 text-slate-950 shadow-[0_5px_0_#92400e]',
+                        decorationType: 'mythic_ruins',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><polygon points="32,8 52,52 12,52" fill="#fb923c" stroke="#fef3c7" stroke-width="2.5"/></svg>`,
+                        proofScene: {
+                            badge: 'KANTO • PSEUDOLENDÁRIO #0149',
+                            caption: 'DRAGONITE cruzou os céus de Kanto em velocidade supersônica!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-b from-sky-500 via-orange-400 to-amber-800 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <ellipse cx="200" cy="100" rx="38" ry="34" fill="#f97316" stroke="#451a03" stroke-width="3"/>
+                                            <circle cx="200" cy="60" r="22" fill="#f97316" stroke="#451a03" stroke-width="3"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#451a03" stroke="#fde68a" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#fef3c7" font-family="monospace">DRAGONITE #0149</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'medio_7',
+                        question: 'Qual Pokémon peixe fraco evolui para o temível Gyarados no nível 20?',
+                        expectedAnswer: 'magikarp',
+                        caseSensitive: false,
+                        themeName: 'Lago da Fúria',
+                        hint: 'Seu golpe mais famoso é o inofensivo Splash (Borrifada)!',
+                        explanation: 'Após muita paciência treinando Magikarp até o nível 20, ele se transforma no colossal Gyarados!',
+                        bgClass: 'from-blue-800 via-red-900 to-slate-950',
+                        cardClass: 'bg-blue-950/75 border-red-400/50',
+                        accentBtn: 'bg-red-400 hover:bg-red-300 text-slate-950 shadow-[0_5px_0_#991b1b]',
+                        decorationType: 'water_ground',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><ellipse cx="32" cy="32" rx="20" ry="12" fill="#f87171" stroke="#fef2f2" stroke-width="2.5"/></svg>`,
+                        proofScene: {
+                            badge: 'LAGO DA FÚRIA • NÍVEL 20',
+                            caption: 'MAGIKARP usou SPLASH... e no Nível 20 evoluiu para GYARADOS!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-b from-sky-400 via-blue-700 to-slate-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <ellipse cx="200" cy="88" rx="44" ry="26" fill="#ef4444" stroke="#1e293b" stroke-width="3"/>
+                                            <polygon points="186,62 200,42 214,62" fill="#facc15"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#1e3a8a" stroke="#fca5a5" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#ffffff" font-family="monospace">MAGIKARP → GYARADOS</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'medio_8',
+                        question: 'Qual trio de aves lendárias de Kanto começa com Articuno, Zapdos e...?',
+                        expectedAnswer: 'moltres',
+                        caseSensitive: false,
+                        themeName: 'Ilhas Espuma do Mar & Monte Brasa',
+                        hint: 'A ave lendária de Fogo e Voador da primeira geração.',
+                        explanation: 'Moltres completa o lendário trio de aves de Kanto ao lado de Articuno (Gelo) e Zapdos (Elétrico)!',
+                        bgClass: 'from-red-800 via-amber-800 to-slate-950',
+                        cardClass: 'bg-red-950/75 border-yellow-400/50',
+                        accentBtn: 'bg-yellow-400 hover:bg-yellow-300 text-slate-950 shadow-[0_5px_0_#92400e]',
+                        decorationType: 'divine_pantheon',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><path d="M12 36 Q 32 10 52 36 Q 32 28 12 36 Z" fill="#f97316" stroke="#fef08a" stroke-width="2.5"/></svg>`,
+                        proofScene: {
+                            badge: 'TRIO LENDÁRIO • #0146',
+                            caption: 'MOLTRES abriu suas asas flamejantes iluminando os céus de Kanto!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-br from-yellow-400 via-orange-600 to-red-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <path d="M95 75 Q 160 40 200 84 Q 240 40 305 75 Q 245 95 200 96 Q 155 95 95 75 Z" fill="#f97316" stroke="#fef08a" stroke-width="3"/>
+                                            <circle cx="200" cy="76" r="14" fill="#fbbf24"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#7c2d12" stroke="#fde047" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#fef08a" font-family="monospace">MOLTRES #0146</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'medio_9',
+                        question: 'Qual Pokémon Psíquico de Kanto segura duas colheres para ampliar seus poderes?',
+                        expectedAnswer: 'alakazam',
+                        caseSensitive: false,
+                        themeName: 'Ginásio de Saffron',
+                        hint: 'Evolução de Kadabra com QI superior a 5.000!',
+                        explanation: 'Alakazam concentra suas ondas cerebrais usando duas colheres e possui memória fotográfica infinita!',
+                        bgClass: 'from-yellow-800 via-purple-900 to-slate-950',
+                        cardClass: 'bg-purple-950/75 border-yellow-400/50',
+                        accentBtn: 'bg-yellow-400 hover:bg-yellow-300 text-slate-950 shadow-[0_5px_0_#a16207]',
+                        decorationType: 'mythic_ruins',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><circle cx="32" cy="24" r="10" fill="none" stroke="#fde047" stroke-width="3"/><line x1="32" y1="34" x2="32" y2="54" stroke="#fde047" stroke-width="3"/></svg>`,
+                        proofScene: {
+                            badge: 'GINÁSIO DE SAFFRON • #0065',
+                            caption: 'ALAKAZAM dobrou suas colheres com o poder de PSÍQUICO!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-br from-purple-900 via-amber-800 to-slate-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <polygon points="175,64 200,36 225,64 200,96" fill="#facc15" stroke="#451a03" stroke-width="3"/>
+                                            <line x1="145" y1="55" x2="145" y2="115" stroke="#e2e8f0" stroke-width="4"/>
+                                            <line x1="255" y1="55" x2="255" y2="115" stroke="#e2e8f0" stroke-width="4"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#3b0764" stroke="#fde047" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#fef08a" font-family="monospace">ALAKAZAM #0065</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'medio_10',
+                        question: 'Qual Pokémon lendário guardião dos mares protagonizou o filme Pokémon 2000?',
+                        expectedAnswer: 'lugia',
+                        caseSensitive: false,
+                        themeName: 'Ilhas Laranja • Santuário Submarino',
+                        hint: 'É o mestre do trio de aves lendárias de Kanto e capa de Pokémon Silver.',
+                        explanation: 'Lugia acalma as tempestades causadas por Articuno, Zapdos e Moltres com a canção da ocarina!',
+                        bgClass: 'from-sky-900 via-indigo-950 to-slate-950',
+                        cardClass: 'bg-sky-950/80 border-cyan-300/50',
+                        accentBtn: 'bg-cyan-300 hover:bg-cyan-200 text-slate-950 shadow-[0_5px_0_#155e75]',
+                        decorationType: 'water_ground',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><path d="M10 38 Q 32 14 54 38" fill="none" stroke="#bae6fd" stroke-width="4" stroke-linecap="round"/></svg>`,
+                        proofScene: {
+                            badge: 'ILHAS LARANJA • #0249',
+                            caption: 'LUGIA emergiu das profundezas disparando AEROEXPLOSÃO!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-b from-sky-300 via-blue-800 to-slate-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <path d="M105 70 Q 165 48 200 84 Q 235 48 295 70 Q 240 94 200 96 Q 160 94 105 70 Z" fill="#f8fafc" stroke="#1e3a8a" stroke-width="3"/>
+                                            <circle cx="200" cy="68" r="14" fill="#f8fafc" stroke="#1e3a8a" stroke-width="3"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#0f172a" stroke="#bae6fd" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#e0f2fe" font-family="monospace">LUGIA #0249</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    }
+                ]
+            },
+
+            dificil: {
+                label: 'MODO DIFÍCIL',
+                speaker: 'MESTRE RED',
+                questions: [
+                    {
+                        id: 'dificil_1',
+                        question: 'Qual é o único Pokémon da franquia com a combinação de tipos Fogo e Água?',
+                        expectedAnswer: 'volcanion',
+                        caseSensitive: false,
+                        themeName: 'Paradoxo Elemental: Fogo & Água',
+                        hint: 'Um Pokémon Mítico de Kalos que usa anéis nas costas para disparar vapor superaquecido.',
+                        explanation: 'Volcanion (#0721) é o único Pokémon existente com a tipagem dupla Fogo/Água!',
+                        bgClass: 'from-red-900 via-purple-950 to-blue-950',
+                        cardClass: 'bg-slate-950/80 border-cyan-400/50',
+                        accentBtn: 'bg-gradient-to-r from-orange-400 to-cyan-400 text-slate-950 shadow-[0_5px_0_#1e293b]',
+                        decorationType: 'water_ground',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><circle cx="24" cy="32" r="14" fill="#ef4444" opacity="0.85"/><circle cx="40" cy="32" r="14" fill="#38bdf8" opacity="0.85"/></svg>`,
+                        proofScene: {
+                            badge: 'MÍTICO DE KALOS • #0721',
+                            caption: 'VOLCANION (Fogo / Água) liberou ERUPÇÃO DE VAPOR combinando magma e água!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-r from-red-900 via-slate-900 to-blue-900 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <path d="M162 66 A 42 42 0 1 1 238 66" fill="none" stroke="#b91c1c" stroke-width="11"/>
+                                            <ellipse cx="200" cy="104" rx="46" ry="34" fill="#991b1b" stroke="#1e293b" stroke-width="3"/>
+                                        </g>
+                                        <rect x="115" y="148" width="170" height="20" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#bae6fd" font-family="monospace">VOLCANION • FOGO/ÁGUA</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'dificil_2',
+                        question: 'Qual é o nome da temida Campeã da Liga Pokémon de Sinnoh?',
+                        expectedAnswer: 'cynthia',
+                        caseSensitive: false,
+                        themeName: 'Câmara da Campeã de Sinnoh',
+                        hint: 'Seu Pokémon ás é um Garchomp extremamente poderoso e sua música de piano assusta qualquer jogador.',
+                        explanation: 'Cynthia é considerada uma das Campeãs mais difíceis e icônicas de toda a história de Pokémon!',
+                        bgClass: 'from-neutral-900 via-zinc-900 to-amber-950',
+                        cardClass: 'bg-zinc-950/85 border-amber-300/60',
+                        accentBtn: 'bg-amber-300 hover:bg-amber-200 text-slate-950 shadow-[0_5px_0_#78350f]',
+                        decorationType: 'divine_pantheon',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><rect x="14" y="16" width="36" height="32" rx="4" fill="#ffffff" stroke="#18181b" stroke-width="3"/></svg>`,
+                        proofScene: {
+                            badge: 'LIGA DE SINNOH • CAMPEÃ',
+                            caption: 'A CAMPEÃ CYNTHIA enviou GARCHOMP para o campo de batalha!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-b from-zinc-900 via-neutral-950 to-amber-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <ellipse cx="200" cy="102" rx="34" ry="38" fill="#1e3a8a" stroke="#0f172a" stroke-width="3"/>
+                                            <polygon points="182,76 218,76 208,128 192,128" fill="#dc2626"/>
+                                        </g>
+                                        <rect x="115" y="148" width="170" height="20" rx="5" fill="#18181b" stroke="#facc15" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#fde047" font-family="monospace">CAMPEÃ CYNTHIA &amp; GARCHOMP</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'dificil_3',
+                        question: 'Qual Pokémon Inseto/Fantasma possui apenas 1 de HP e a habilidade Wonder Guard?',
+                        expectedAnswer: 'shedinja',
+                        caseSensitive: false,
+                        themeName: 'Casca Vazia de Hoenn',
+                        hint: 'Aparece misteriosamente na equipe quando Nincada evolui para Ninjask.',
+                        explanation: 'Shedinja tem apenas 1 ponto de vida, mas sua habilidade Wonder Guard bloqueia qualquer ataque que não seja super efetivo!',
+                        bgClass: 'from-stone-900 via-amber-950 to-purple-950',
+                        cardClass: 'bg-stone-950/80 border-amber-300/40',
+                        accentBtn: 'bg-amber-300 hover:bg-amber-200 text-slate-950 shadow-[0_5px_0_#78350f]',
+                        decorationType: 'paldea_region',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><text x="32" y="40" text-anchor="middle" font-size="14" font-weight="900" fill="#fef3c7">1 HP</text></svg>`,
+                        proofScene: {
+                            badge: 'WONDER GUARD • HP: 1/1',
+                            caption: 'A habilidade WONDER GUARD protegeu SHEDINJA! Ataques normais não surtem efeito!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-b from-slate-950 via-amber-950 to-stone-900 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <ellipse cx="200" cy="34" rx="22" ry="5" fill="none" stroke="#fde047" stroke-width="3.5"/>
+                                            <ellipse cx="200" cy="88" rx="28" ry="34" fill="#d97706" stroke="#451a03" stroke-width="2.5"/>
+                                        </g>
+                                        <rect x="125" y="148" width="150" height="20" rx="5" fill="#1c1917" stroke="#fde047" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#fef08a" font-family="monospace">SHEDINJA • 1/1 HP</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'dificil_4',
+                        question: 'Qual pseudolendário de Unova evolui apenas no altíssimo nível 64?',
+                        expectedAnswer: 'hydreigon',
+                        caseSensitive: false,
+                        themeName: 'O Dragão Brutal de Unova',
+                        hint: 'É um dragão sombrio de três cabeças, evolução final de Deino e Zweilous.',
+                        explanation: 'Zweilous só evolui para Hydreigon no nível 64 — a evolução por nível mais tardia da série!',
+                        bgClass: 'from-indigo-950 via-slate-900 to-rose-950',
+                        cardClass: 'bg-indigo-950/85 border-rose-500/50',
+                        accentBtn: 'bg-rose-500 hover:bg-rose-400 text-white shadow-[0_5px_0_#881337]',
+                        decorationType: 'paldea_region',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><text x="32" y="38" text-anchor="middle" font-size="15" font-weight="900" fill="#fda4af">Lv.64</text></svg>`,
+                        proofScene: {
+                            badge: 'UNOVA • NÍVEL 64',
+                            caption: 'ZWEILOUS atingiu o NÍVEL 64 e evoluiu para o temível HYDREIGON!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-br from-slate-950 via-indigo-950 to-rose-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <ellipse cx="200" cy="96" rx="28" ry="34" fill="#1d4ed8" stroke="#0f172a" stroke-width="2.5"/>
+                                            <circle cx="200" cy="52" r="18" fill="#1d4ed8" stroke="#0f172a" stroke-width="2.5"/>
+                                        </g>
+                                        <rect x="125" y="148" width="150" height="20" rx="5" fill="#1e1b4b" stroke="#f43f5e" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#fda4af" font-family="monospace">HYDREIGON #0635</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'dificil_5',
+                        question: 'Qual é o Pokémon número #0001 da Pokédex Nacional?',
+                        expectedAnswer: 'bulbasaur',
+                        caseSensitive: false,
+                        themeName: 'Registro #0001 • Laboratório de Pallet',
+                        hint: 'Não é o Pikachu nem o Arceus — é o inicial de Planta de Kanto!',
+                        explanation: 'Bulbasaur ocupa oficialmente a posição #0001 da Pokédex Nacional desde a primeira geração!',
+                        bgClass: 'from-emerald-800 via-teal-900 to-slate-950',
+                        cardClass: 'bg-emerald-950/80 border-emerald-400/60',
+                        accentBtn: 'bg-emerald-400 hover:bg-emerald-300 text-slate-950 shadow-[0_5px_0_#065f46]',
+                        decorationType: 'water_ground',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><text x="32" y="38" text-anchor="middle" font-size="14" font-weight="900" fill="#6ee7b7">#0001</text></svg>`,
+                        proofScene: {
+                            badge: 'POKÉDEX NACIONAL • #0001',
+                            caption: 'REGISTRO #0001: BULBASAUR — O primeiro Pokémon catalogado na Pokédex!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-br from-emerald-500 via-teal-600 to-slate-900 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <path d="M168 78 C 168 42 232 42 232 78 Z" fill="#16a34a" stroke="#064e3b" stroke-width="3"/>
+                                            <ellipse cx="200" cy="96" rx="44" ry="30" fill="#2dd4bf" stroke="#064e3b" stroke-width="3"/>
+                                        </g>
+                                        <rect x="125" y="148" width="150" height="20" rx="5" fill="#064e3b" stroke="#6ee7b7" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#a7f3d0" font-family="monospace">BULBASAUR #0001</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'dificil_6',
+                        question: 'Qual Pokémon de Hoenn é conhecido por prever desastres naturais com seu chifre?',
+                        expectedAnswer: 'absol',
+                        caseSensitive: false,
+                        themeName: 'Picos Nebulosos de Hoenn',
+                        hint: 'É um Pokémon branco do tipo Sombrio com uma lâmina curva na lateral da cabeça.',
+                        explanation: 'Absol aparece perto de vilarejos apenas para avisar os humanos sobre terremotos e tempestades!',
+                        bgClass: 'from-slate-800 via-zinc-900 to-indigo-950',
+                        cardClass: 'bg-slate-950/80 border-slate-300/50',
+                        accentBtn: 'bg-slate-200 hover:bg-white text-slate-950 shadow-[0_5px_0_#475569]',
+                        decorationType: 'mythic_ruins',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><path d="M22 50 C18 28 30 14 46 12 C36 24 34 38 38 50 Z" fill="#e2e8f0"/></svg>`,
+                        proofScene: {
+                            badge: 'HOENN • ARAUTO DO DESTINO #0359',
+                            caption: 'ABSOL surgiu no alto do penhasco pressentindo uma mudança nos ventos!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-b from-slate-700 via-slate-900 to-indigo-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <circle cx="200" cy="76" r="24" fill="#f8fafc" stroke="#1e293b" stroke-width="3"/>
+                                            <path d="M216 58 Q 252 34 242 74 Z" fill="#334155"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#f8fafc" font-family="monospace">ABSOL #0359</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'dificil_7',
+                        question: 'Qual Ultra Beast de Alola tem a aparência de um mosquito musculoso?',
+                        expectedAnswer: 'buzzwole',
+                        caseSensitive: false,
+                        themeName: 'Ultra Espaço • UB-02 Absorption',
+                        hint: 'É do tipo Inseto/Lutador e vive exibindo seus músculos vermelhos!',
+                        explanation: 'Buzzwole (UB-02 Absorption) vem de outra dimensão através das Ultra Wormholes de Alola!',
+                        bgClass: 'from-rose-900 via-red-950 to-slate-950',
+                        cardClass: 'bg-rose-950/80 border-red-400/50',
+                        accentBtn: 'bg-red-400 hover:bg-red-300 text-slate-950 shadow-[0_5px_0_#991b1b]',
+                        decorationType: 'paldea_region',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><text x="32" y="38" text-anchor="middle" font-size="14" font-weight="900" fill="#fda4af">UB-02</text></svg>`,
+                        proofScene: {
+                            badge: 'ULTRA WORMHOLE • #0794',
+                            caption: 'BUZZWOLE emergiu de uma fenda dimensional exibindo força colosal!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-br from-rose-700 via-red-900 to-slate-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <ellipse cx="200" cy="88" rx="44" ry="30" fill="#dc2626" stroke="#1e293b" stroke-width="3"/>
+                                            <circle cx="156" cy="82" r="16" fill="#ef4444" stroke="#1e293b" stroke-width="2.5"/>
+                                            <circle cx="244" cy="82" r="16" fill="#ef4444" stroke="#1e293b" stroke-width="2.5"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#450a0a" stroke="#fca5a5" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#fecaca" font-family="monospace">BUZZWOLE #0794</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'dificil_8',
+                        question: 'Qual Pokémon fóssil de Hoenn possui os tipos Pedra e Planta?',
+                        expectedAnswer: 'cradily',
+                        caseSensitive: false,
+                        themeName: 'Fóssil Raiz • Museu de Rustboro',
+                        hint: 'É a evolução do Lileep, revivido a partir do Root Fossil.',
+                        explanation: 'Cradily combina Pedra e Planta, anulando várias fraquezas clássicas de ambos os tipos!',
+                        bgClass: 'from-emerald-900 via-stone-800 to-slate-950',
+                        cardClass: 'bg-emerald-950/80 border-lime-400/50',
+                        accentBtn: 'bg-lime-400 hover:bg-lime-300 text-slate-950 shadow-[0_5px_0_#3f6212]',
+                        decorationType: 'water_ground',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><circle cx="32" cy="32" r="18" fill="#4d7c0f" stroke="#ecfccb" stroke-width="3"/></svg>`,
+                        proofScene: {
+                            badge: 'FÓSSIL RAIZ • #0346',
+                            caption: 'CRADILY (Pedra / Planta) fixou suas raízes no leito marinho ancestral!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-b from-teal-700 via-emerald-900 to-stone-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <ellipse cx="200" cy="96" rx="34" ry="30" fill="#3f6212" stroke="#14532d" stroke-width="3"/>
+                                            <circle cx="200" cy="56" r="18" fill="#1a2e05" stroke="#ec4899" stroke-width="3"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#14532d" stroke="#bef264" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#ecfccb" font-family="monospace">CRADILY #0346</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'dificil_9',
+                        question: 'Qual Pokémon Mítico de Johto viaja através do tempo pelas florestas?',
+                        expectedAnswer: 'celebi',
+                        caseSensitive: false,
+                        themeName: 'Santuário da Floresta Ilex',
+                        hint: 'É conhecido como a Voz da Floresta e tem os tipos Psíquico e Planta.',
+                        explanation: 'Celebi viaja livremente pelo passado e futuro deixando plantas e árvores florescendo por onde passa!',
+                        bgClass: 'from-lime-700 via-emerald-800 to-teal-950',
+                        cardClass: 'bg-emerald-950/80 border-lime-300/60',
+                        accentBtn: 'bg-lime-300 hover:bg-lime-200 text-slate-950 shadow-[0_5px_0_#3f6212]',
+                        decorationType: 'divine_pantheon',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><path d="M32 10 C42 22 46 38 32 52 C18 38 22 22 32 10 Z" fill="#bef264"/></svg>`,
+                        proofScene: {
+                            badge: 'FLORESTA ILEX • #0251',
+                            caption: 'CELEBI abriu um portal temporal iluminando toda a Floresta Ilex!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-br from-lime-300 via-emerald-600 to-teal-950 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <circle cx="200" cy="76" r="22" fill="#bef264" stroke="#14532d" stroke-width="2.5"/>
+                                            <ellipse cx="200" cy="108" rx="14" ry="20" fill="#a3e635" stroke="#14532d" stroke-width="2.5"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#064e3b" stroke="#d9f99d" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#ecfccb" font-family="monospace">CELEBI #0251</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    },
+                    {
+                        id: 'dificil_10',
+                        question: 'Qual Pokémon lendário controla o tempo na região de Sinnoh?',
+                        expectedAnswer: 'dialga',
+                        caseSensitive: false,
+                        themeName: 'Coluna Lança • Dimensão Temporal',
+                        hint: 'É do tipo Aço e Dragão, rival direto de Palkia (que controla o espaço).',
+                        explanation: 'Dizem as lendas de Sinnoh que o tempo começou a correr no instante em que o coração de Dialga bateu!',
+                        bgClass: 'from-blue-950 via-indigo-900 to-cyan-950',
+                        cardClass: 'bg-blue-950/85 border-cyan-400/60',
+                        accentBtn: 'bg-cyan-400 hover:bg-cyan-300 text-slate-950 shadow-[0_5px_0_#155e75]',
+                        decorationType: 'divine_pantheon',
+                        iconSvg: `<svg viewBox="0 0 64 64" class="w-12 h-12"><polygon points="32,8 50,32 32,56 14,32" fill="#38bdf8" stroke="#e0f2fe" stroke-width="2.5"/></svg>`,
+                        proofScene: {
+                            badge: 'DIVINDADE DO TEMPO • #0483',
+                            caption: 'DIALGA rugiu distorcendo o fluxo temporal com RUGIDO DO TEMPO!',
+                            renderHtml: () => `
+                                <div class="relative w-full h-full bg-gradient-to-br from-slate-950 via-blue-900 to-cyan-800 overflow-hidden">
+                                    <svg viewBox="0 0 400 180" class="w-full h-full">
+                                        <g class="animate-float">
+                                            <ellipse cx="200" cy="96" rx="40" ry="30" fill="#1d4ed8" stroke="#0f172a" stroke-width="3"/>
+                                            <polygon points="200,82 212,96 200,110 188,96" fill="#7dd3fc" stroke="#ffffff" stroke-width="2"/>
+                                        </g>
+                                        <rect x="130" y="148" width="140" height="20" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+                                        <text x="200" y="161" text-anchor="middle" font-size="9" font-weight="900" fill="#bae6fd" font-family="monospace">DIALGA #0483</text>
+                                    </svg>
+                                </div>
+                            `
+                        }
+                    }
+                ]
+            }
+        };
+
+        // =========================================================================
+        // 2. ESTADO DA APLICAÇÃO E ÁUDIO
+        // =========================================================================
+        let trainerName = '';
+        let currentDifficulty = 'facil';
+        let activeQuestions = [];
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let soundEnabled = true;
+        let userHistory = [];
+        let audioCtx = null;
+        let typingTimeout = null;
+        let questionTypingTimeout = null;
+
+        function playSound(type) {
+            if (!soundEnabled) return;
+            try {
+                if (!audioCtx) {
+                    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+
+                const now = audioCtx.currentTime;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+
+                if (type === 'correct') {
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(523.25, now);
+                    osc.frequency.setValueAtTime(659.25, now + 0.1);
+                    osc.frequency.setValueAtTime(783.99, now + 0.2);
+                    osc.frequency.setValueAtTime(1046.50, now + 0.3);
+                    gain.gain.setValueAtTime(0.18, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.55);
+                    osc.start(now);
+                    osc.stop(now + 0.55);
+                } else if (type === 'wrong') {
+                    osc.type = 'sawtooth';
+                    osc.frequency.setValueAtTime(220, now);
+                    osc.frequency.linearRampToValueAtTime(130, now + 0.35);
+                    gain.gain.setValueAtTime(0.15, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
+                    osc.start(now);
+                    osc.stop(now + 0.4);
+                } else if (type === 'click') {
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(620, now);
+                    gain.gain.setValueAtTime(0.08, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
+                    osc.start(now);
+                    osc.stop(now + 0.08);
+                }
+            } catch (e) {
+                // Ignora bloqueios de áudio antes de interação
+            }
+        }
+
+        function toggleSound() {
+            soundEnabled = !soundEnabled;
+            document.getElementById('sound-icon').textContent = soundEnabled ? '🔊' : '🔇';
+            document.getElementById('sound-label').textContent = soundEnabled ? 'Som' : 'Mudo';
+        }
+
+        // =========================================================================
+        // 3. FUNÇÃO DE VALIDAÇÃO EM JAVASCRIPT (CONVERTIDA DO CÓDIGO PYTHON)
+        // =========================================================================
+        function verificarRespostaJS(questionObj, respostaUsuario) {
+            const valorLimpo = respostaUsuario.trim();
+            let acertou = false;
+
+            if (questionObj.caseSensitive) {
+                acertou = (valorLimpo === questionObj.expectedAnswer);
+            } else {
+                acertou = (valorLimpo.toLowerCase() === questionObj.expectedAnswer.toLowerCase());
+            }
+
+            if (acertou) {
+                return {
+                    isCorrect: true,
+                    mensagem: "PARABENS, você acertou"
+                };
+            } else {
+                return {
+                    isCorrect: false,
+                    mensagem: "Você errou!"
+                };
+            }
+        }
+
+        // =========================================================================
+        // 4. DIGITAÇÃO ESTILO POKÉMON (PERGUNTA E CENA)
+        // =========================================================================
+        function typeQuestionText(text) {
+            clearTimeout(questionTypingTimeout);
+            const el = document.getElementById('question-text');
+            el.innerHTML = '<span class="typing-cursor"></span>';
+            let idx = 0;
+
+            function step() {
+                if (idx < text.length) {
+                    const currentSlice = text.slice(0, idx + 1);
+                    el.innerHTML = `${currentSlice}<span class="typing-cursor"></span>`;
+                    idx++;
+                    questionTypingTimeout = setTimeout(step, 20);
+                } else {
+                    el.innerHTML = `${text}<span class="typing-cursor"></span>`;
+                }
+            }
+            step();
+        }
+
+        function typeWriterEffect(element, fullText, speed = 18) {
+            clearTimeout(typingTimeout);
+            element.textContent = '';
+            let i = 0;
+            function typeChar() {
+                if (i < fullText.length) {
+                    element.textContent += fullText.charAt(i);
+                    i++;
+                    typingTimeout = setTimeout(typeChar, speed);
+                }
+            }
+            typeChar();
+        }
+
+        // =========================================================================
+        // 5. DECORAÇÕES DE FUNDO POR TEMA
+        // =========================================================================
+        function updateBackgroundDecorations(type) {
+            const container = document.getElementById('bg-decorations');
+            container.innerHTML = '';
+
+            const svgTemplates = {
+                water_ground: `<svg viewBox="0 0 24 24" class="w-8 h-8 text-sky-300/20 fill-current"><path d="M12 2C12 2 5 10 5 15a7 7 0 0 0 14 0c0-5-7-13-7-13z"/></svg>`,
+                mythic_ruins: `<svg viewBox="0 0 24 24" class="w-9 h-9 text-amber-300/20 stroke-current fill-none" stroke-width="2"><polygon points="12,2 22,9 18,21 6,21 2,9"/><circle cx="12" cy="12" r="3"/></svg>`,
+                paldea_region: `<svg viewBox="0 0 24 24" class="w-8 h-8 text-fuchsia-300/25 fill-current"><polygon points="12,2 21,12 12,22 3,12"/></svg>`,
+                divine_pantheon: `<svg viewBox="0 0 24 24" class="w-9 h-9 text-yellow-200/25 fill-current"><path d="M3 18L5 8l5 5 2-7 2 7 5-5 2 10H3z"/></svg>`,
+                world_fame: `<svg viewBox="0 0 24 24" class="w-8 h-8 text-white/20 fill-current"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9"/></svg>`,
+                pokeball: `<svg viewBox="0 0 24 24" class="w-10 h-10 text-white/10 stroke-current fill-none" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><circle cx="12" cy="12" r="3"/></svg>`
+            };
+
+            const template = svgTemplates[type] || svgTemplates.pokeball;
+            const positions = [
+                { top: '8%', left: '6%', delay: '0s' },
+                { top: '18%', left: '84%', delay: '1.1s' },
+                { top: '46%', left: '10%', delay: '2.0s' },
+                { top: '68%', left: '86%', delay: '0.6s' },
+                { top: '82%', left: '16%', delay: '1.6s' },
+                { top: '34%', left: '90%', delay: '2.4s' }
+            ];
+
+            positions.forEach(pos => {
+                const wrapper = document.createElement('div');
+                wrapper.className = 'absolute animate-float';
+                wrapper.style.top = pos.top;
+                wrapper.style.left = pos.left;
+                wrapper.style.animationDelay = pos.delay;
+                wrapper.innerHTML = template;
+                container.appendChild(wrapper);
+            });
+        }
+
+        // =========================================================================
+        // 6. CONTROLE DE TELAS E FLUXO DO JOGO
+        // =========================================================================
+        function startQuiz(difficulty = 'facil') {
+            const nameInput = document.getElementById('trainer-name-input');
+            const nameError = document.getElementById('trainer-name-error');
+            const nameBox = document.getElementById('trainer-name-box');
+            const typedName = nameInput.value.trim();
+
+            if (!typedName) {
+                nameError.classList.remove('hidden');
+                nameBox.classList.remove('animate-shake');
+                void nameBox.offsetWidth;
+                nameBox.classList.add('animate-shake');
+                nameInput.focus();
+                playSound('wrong');
+                return;
+            }
+
+            nameError.classList.add('hidden');
+            trainerName = typedName;
+
+            playSound('click');
+            currentDifficulty = difficulty;
+            const modeConfig = QUIZ_MODES[difficulty] || QUIZ_MODES.facil;
+            activeQuestions = modeConfig.questions;
+            currentQuestionIndex = 0;
+            score = 0;
+            userHistory = [];
+
+            document.getElementById('start-screen').classList.add('hidden');
+            document.getElementById('result-screen').classList.add('hidden');
+            document.getElementById('quiz-screen').classList.remove('hidden');
+            document.getElementById('score-badge').classList.remove('hidden');
+
+            document.getElementById('current-score').textContent = '0';
+            document.getElementById('total-questions-badge').textContent = activeQuestions.length;
+            document.getElementById('active-trainer-pill').textContent = `🧢 ${trainerName}`;
+            document.getElementById('difficulty-pill').textContent = modeConfig.label;
+            document.getElementById('speaker-name').textContent = modeConfig.speaker;
+
+            loadQuestionScreen(0);
+        }
+
+        function loadQuestionScreen(index) {
+            const currentQ = activeQuestions[index];
+            const total = activeQuestions.length;
+            const body = document.getElementById('main-body');
+            const card = document.getElementById('question-card');
+            const submitBtn = document.getElementById('submit-btn');
+
+            body.className = `min-h-screen transition-all duration-700 ease-in-out bg-gradient-to-br ${currentQ.bgClass} text-white flex flex-col justify-between relative overflow-x-hidden`;
+            card.className = `backdrop-blur-xl border-2 rounded-3xl p-5 sm:p-8 shadow-2xl transition-all duration-500 animate-slide-up ${currentQ.cardClass}`;
+            submitBtn.className = `w-full py-4 px-6 rounded-2xl font-black text-base sm:text-lg uppercase tracking-wider active:translate-y-1 transition-all cursor-pointer ${currentQ.accentBtn}`;
+
+            updateBackgroundDecorations(currentQ.decorationType);
+
+            document.getElementById('question-counter').textContent = `Pergunta ${index + 1} de ${total}`;
+            document.getElementById('theme-badge').textContent = currentQ.themeName;
+            document.getElementById('progress-bar').style.width = `${((index + 1) / total) * 100}%`;
+            document.getElementById('theme-icon-container').innerHTML = currentQ.iconSvg;
+            document.getElementById('question-hint').textContent = `💡 Dica: ${currentQ.hint}`;
+
+            const input = document.getElementById('answer-input');
+            input.value = '';
+            input.disabled = false;
+            submitBtn.classList.remove('hidden');
+
+            document.getElementById('feedback-box').classList.add('hidden');
+            document.getElementById('proof-scene-box').classList.add('hidden');
+
+            typeQuestionText(currentQ.question);
+            setTimeout(() => input.focus(), 120);
+        }
+
+        function handleAnswerSubmit(event) {
+            event.preventDefault();
+            const input = document.getElementById('answer-input');
+            const userAnswer = input.value;
+            const currentQ = activeQuestions[currentQuestionIndex];
+            const card = document.getElementById('question-card');
+
+            if (!userAnswer.trim()) {
+                card.classList.remove('animate-shake');
+                void card.offsetWidth;
+                card.classList.add('animate-shake');
+                input.focus();
+                return;
+            }
+
+            const resultado = verificarRespostaJS(currentQ, userAnswer);
+
+            input.disabled = true;
+            document.getElementById('submit-btn').classList.add('hidden');
+
+            const feedbackBox = document.getElementById('feedback-box');
+            const feedbackTitle = document.getElementById('feedback-title');
+            const feedbackDetail = document.getElementById('feedback-detail');
+            const nextBtn = document.getElementById('next-btn');
+            const proofBox = document.getElementById('proof-scene-box');
+
+            feedbackBox.classList.remove('hidden', 'bg-emerald-500/25', 'border-emerald-400', 'text-emerald-100', 'bg-red-500/25', 'border-red-400', 'text-red-100');
+            proofBox.classList.add('hidden');
+
+            if (resultado.isCorrect) {
+                score++;
+                document.getElementById('current-score').textContent = score;
+                playSound('correct');
+
+                feedbackBox.classList.add('bg-emerald-500/25', 'border-emerald-400', 'text-emerald-100');
+                feedbackTitle.textContent = resultado.mensagem;
+                feedbackDetail.textContent = currentQ.explanation;
+
+                if (currentQ.proofScene) {
+                    proofBox.classList.remove('hidden');
+                    document.getElementById('proof-scene-badge').textContent = currentQ.proofScene.badge;
+                    document.getElementById('proof-scene-stage').innerHTML = currentQ.proofScene.renderHtml();
+                    typeWriterEffect(document.getElementById('proof-scene-caption'), currentQ.proofScene.caption);
+                }
+            } else {
+                playSound('wrong');
+                card.classList.remove('animate-shake');
+                void card.offsetWidth;
+                card.classList.add('animate-shake');
+
+                feedbackBox.classList.add('bg-red-500/25', 'border-red-400', 'text-red-100');
+                feedbackTitle.textContent = resultado.mensagem;
+                const hintCase = currentQ.caseSensitive ? ' (atenção: todo em minúsculo!)' : '';
+                feedbackDetail.textContent = `A resposta correta era "${currentQ.expectedAnswer}"${hintCase}. ${currentQ.explanation}`;
+            }
+
+            userHistory.push({
+                question: currentQ.question,
+                userAnswer: userAnswer,
+                correctAnswer: currentQ.expectedAnswer,
+                isCorrect: resultado.isCorrect,
+                mensagem: resultado.mensagem
+            });
+
+            nextBtn.textContent = currentQuestionIndex < activeQuestions.length - 1 ? 'Próxima Tela ➔' : 'Ver Resultado & Ranking 🏆';
+        }
+
+        function replayProofScene() {
+            const currentQ = activeQuestions[currentQuestionIndex];
+            if (!currentQ || !currentQ.proofScene) return;
+            playSound('click');
+            const stage = document.getElementById('proof-scene-stage');
+            stage.innerHTML = '';
+            void stage.offsetWidth;
+            stage.innerHTML = currentQ.proofScene.renderHtml();
+            typeWriterEffect(document.getElementById('proof-scene-caption'), currentQ.proofScene.caption);
+        }
+
+        function nextQuestion() {
+            playSound('click');
+            clearTimeout(typingTimeout);
+            clearTimeout(questionTypingTimeout);
+            currentQuestionIndex++;
+            if (currentQuestionIndex < activeQuestions.length) {
+                loadQuestionScreen(currentQuestionIndex);
+            } else {
+                showResults();
+            }
+        }
+
+        function showResults() {
+            const total = activeQuestions.length;
+            const modeConfig = QUIZ_MODES[currentDifficulty];
+            const earnedRank = getRankByScore(score);
+
+            // Salva a pontuação do jogador no Ranking Geral
+            leaderboardEntries.push({
+                name: trainerName,
+                mode: modeConfig.label.replace('MODO ', ''),
+                score: score,
+                isUser: true
+            });
+
+            document.getElementById('quiz-screen').classList.add('hidden');
+            document.getElementById('result-screen').classList.remove('hidden');
+
+            const body = document.getElementById('main-body');
+            body.className = 'min-h-screen transition-all duration-700 ease-in-out bg-gradient-to-br from-indigo-900 via-purple-900 to-slate-950 text-white flex flex-col justify-between relative overflow-x-hidden';
+            updateBackgroundDecorations('pokeball');
+
+            document.getElementById('result-trainer-heading').textContent = `PARABÉNS, ${trainerName.toUpperCase()}!`;
+            document.getElementById('result-mode-label').textContent = `${modeConfig.label} • ${earnedRank.title}`;
+            document.getElementById('final-score').textContent = `${score} / ${total}`;
+            document.getElementById('final-rank-name').textContent = earnedRank.name;
+
+            document.getElementById('result-rank-ball').innerHTML = earnedRank.svg;
+            const rankBadge = document.getElementById('result-rank-badge');
+            rankBadge.className = `inline-block px-4 py-1.5 rounded-full font-pixel text-xs sm:text-sm mb-3 border-2 shadow-lg ${earnedRank.badgeClass}`;
+            rankBadge.textContent = `RANK ${earnedRank.name.toUpperCase()}`;
+
+            document.getElementById('result-message').textContent = earnedRank.desc;
+            if (score >= 7) {
+                playSound('correct');
+            }
+
+            const summaryContainer = document.getElementById('answers-summary');
+            summaryContainer.innerHTML = userHistory.map((item, idx) => `
+                <div class="p-3 rounded-xl bg-white/10 border ${item.isCorrect ? 'border-emerald-400/40' : 'border-red-400/40'} flex items-center justify-between gap-3 text-xs sm:text-sm">
+                    <div>
+                        <p class="font-bold text-white/95">${idx + 1}. ${item.question}</p>
+                        <p class="text-white/70">Sua resposta: <span class="font-semibold text-white">${item.userAnswer}</span> ${!item.isCorrect ? `(Correta: ${item.correctAnswer})` : ''}</p>
+                    </div>
+                    <span class="font-bold px-2.5 py-1 rounded-lg ${item.isCorrect ? 'bg-emerald-500/30 text-emerald-200' : 'bg-red-500/30 text-red-200'}">
+                        ${item.isCorrect ? '✔ Acertou' : '✖ Errou'}
+                    </span>
+                </div>
+            `).join('');
+        }
+
+        function resetQuiz() {
+            playSound('click');
+            clearTimeout(typingTimeout);
+            clearTimeout(questionTypingTimeout);
+            currentQuestionIndex = 0;
+            score = 0;
+
+            document.getElementById('result-screen').classList.add('hidden');
+            document.getElementById('quiz-screen').classList.add('hidden');
+            document.getElementById('score-badge').classList.add('hidden');
+            document.getElementById('start-screen').classList.remove('hidden');
+
+            const body = document.getElementById('main-body');
+            body.className = 'min-h-screen transition-all duration-700 ease-in-out bg-gradient-to-br from-red-600 via-rose-700 to-slate-900 text-white flex flex-col justify-between relative overflow-x-hidden';
+            updateBackgroundDecorations('pokeball');
+        }
+
+        // Inicialização
+        updateBackgroundDecorations('pokeball');
+        window.startQuiz = startQuiz;
+        window.toggleSound = toggleSound;
+        window.handleAnswerSubmit = handleAnswerSubmit;
+        window.replayProofScene = replayProofScene;
+        window.nextQuestion = nextQuestion;
+        window.resetQuiz = resetQuiz;
+        window.openRankingModal = openRankingModal;
+        window.closeRankingModal = closeRankingModal;
+        window.switchRankingTab = switchRankingTab;
+    </script>
+</body>
+</html>```
